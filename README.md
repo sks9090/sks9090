@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>Hi, I'm SKS 👋<br><br>I'm a software developer passionate about building innovative solutions, solving problems, and creating technology that makes a difference.<br><br>I enjoy working across different areas of software development, from designing intuitive user interfaces to developing efficient applications and building reliable systems.<br><br>I believe great software is built on clean code, thoughtful design, and attention to detail.<br><br>**Building ideas into reality, one line of code at a time.** 🚀
+<br>Hi, I'm SKS 👋<br><br>I'm a software developer passionate about building innovative solutions, solving problems, and creating technology that makes a difference.<br><br>I enjoy working across different areas of software development, from designing intuitive user interfaces to developing efficient applications and building reliable systems.<br><br>I believe great software is built on thoughtful design, and attention to detail.<br><br>**Building ideas into reality, one line of code at a time.** 🚀
 
 
 ## 🌐 Socials:
