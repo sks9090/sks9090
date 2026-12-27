@@ -1,24 +1,122 @@
-# 💫 About Me:
-<br>Hi, I'm SKS 👋<br><br>I'm a software developer passionate about building innovative solutions, solving problems, and creating technology that makes a difference.<br><br>I enjoy working across different areas of software development, from designing intuitive user interfaces to developing efficient applications and building reliable systems.<br><br>I believe great software is built on thoughtful design, and attention to detail.<br><br>**Building ideas into reality, one line of code at a time.** 🚀
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BF62,100:0B3D2E&height=190&section=header&text=Zakaria&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Python%20%26%20TypeScript&descAlignY=58&descSize=18" alt="Zakaria — Software Developer" width="100%"/>
 
-## 🌐 Socials:
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@chill.1343) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/sks) 
+<a href="https://github.com/sks9090"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=00BF62&center=true&vCenter=true&width=620&lines=I+build+apps+people+actually+use;Python+first%2C+TypeScript+close+behind;Beautiful+UI%2C+clean+code%2C+real+features;Learning+cybersecurity%2C+shipping+as+I+go" alt="What I do"/></a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Deno JS](https://img.shields.io/badge/deno%20js-000000?style=for-the-badge&logo=deno&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=Apache%20Flink&logoColor=white) ![Arango DB](https://img.shields.io/badge/ArangoDB-DDE072?style=for-the-badge&logo=arangodb&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sks9090&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sks9090&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sks9090&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p>
+  <a href="https://tiktok.com/@chill.1343"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <a href="https://x.com/sks"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sks9090&style=for-the-badge&color=00BF62&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sks9090&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sks9090&limit=5&theme=radical&combine_all_yearly_contributions=true)
+## 👋 About me
 
----
-[![](https://komarev.com/ghpvc/?username=sks9090&icon=0&color=3)](https://visitcount.itsvg.in)
+I'm **Zakaria**, a software developer who loves turning ideas into polished, real products — not demos. I care about how software **feels** as much as how it works: native-feeling interfaces, thoughtful details, honest features, and code that stays maintainable as it grows.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 🐍 **Python** is my main language — automation, back ends, data pipelines and tools
+- 🔷 **TypeScript** for apps and the web — React Native, Expo, Next.js and Node.js
+- 🎨 Obsessed with **UI/UX**: clean layouts, smooth motion, accessibility, dark mode done right
+- 🔐 Currently learning **cybersecurity** — secure-by-default thinking in everything I ship
+- 🌍 Building for real people, in real languages, on real devices
+
+> *Building ideas into reality, one line of code at a time.*
+
+## 🚀 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📖 AL-IQRAA
+A free, beautiful Quran app for the Muslim community — **no ads, no paywall, no sign-up**.
+
+Complete Quran with translations and tafsir, 97 reciters, prayer times, qibla, adhkar and tasbih, a kids section, memorisation planning, offline downloads and 9 full app languages including Somali.
+
+Built with **React Native + Expo**, designed to feel native on iPhone and Android.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ What I build
+
+- 📱 **Mobile apps** — React Native / Expo, iOS & Android
+- 🌐 **Web apps** — Next.js, TypeScript, clean component design
+- ⚙️ **Back ends & APIs** — Python, Django REST, Node.js, Express
+- 🤖 **Automation & tools** — Python scripts that save real time
+- 🗄️ **Data** — Supabase, Firebase, MySQL, SQLite
+
+Every project: real data, real features, no placeholders.
+
+</td>
+</tr>
+</table>
+
+## 🧰 Tech stack
+
+<div align="center">
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+**Apps & web**
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Django REST](https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+**Data & tools**
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+## 🎯 How I work
+
+| Principle | What it means |
+|---|---|
+| **Ship real things** | Working features over mock-ups; if a button exists, it works |
+| **Design is a feature** | Native feel, consistent icons, motion with purpose |
+| **Clean code** | Readable, typed, maintainable — future me says thanks |
+| **Security matters** | Latest dependencies, no secrets in code, honest privacy |
+| **User in control** | Their data, their choices, no dark patterns |
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=sks9090&theme=dark&hide_border=true&include_all_commits=false&count_private=false&title_color=00BF62&icon_color=00BF62" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sks9090&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=00BF62" alt="Top languages" height="165"/>
+
+<img src="https://streak-stats.demolab.com/?user=sks9090&theme=dark&hide_border=true&ring=00BF62&fire=00BF62&currStreakLabel=00BF62" alt="GitHub streak"/>
+
+</div>
+
+## 🤝 Connect
+
+<div align="center">
+
+<a href="https://tiktok.com/@chill.1343"><img src="https://img.shields.io/badge/TikTok-@chill.1343-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @chill.1343"/></a>
+<a href="https://x.com/sks"><img src="https://img.shields.io/badge/X-@sks-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @sks"/></a>
+
+<br/><br/>
+
+*Thanks for stopping by — explore my repositories, and feel free to say hello.* 👋
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:00BF62&height=90&section=footer" alt="" width="100%"/>
+
+</div>
