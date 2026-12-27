@@ -14,13 +14,23 @@
 
 ## 👋 About me
 
-I'm **Zakaria**, a software developer who loves turning ideas into polished, real products — not demos. I care about how software **feels** as much as how it works: native-feeling interfaces, thoughtful details, honest features, and code that stays maintainable as it grows.
+I'm **Zakaria** — a software developer who turns ideas into polished, real
+products, not demos. I care about how software **feels** as much as how it
+works: native-feeling interfaces, thoughtful details, honest features, and
+code that stays maintainable as it grows.
 
-- 🐍 **Python** is my main language — automation, back ends, data pipelines and tools
-- 🔷 **TypeScript** for apps and the web — React Native, Expo, Next.js and Node.js
-- 🎨 Obsessed with **UI/UX**: clean layouts, smooth motion, accessibility, dark mode done right
-- 🔐 Currently learning **cybersecurity** — secure-by-default thinking in everything I ship
-- 🌍 Building for real people, in real languages, on real devices
+<table>
+<tr>
+<td align="center" width="25%">🐍<br/><b>Python first</b><br/><sub>Automation, back ends,<br/>data pipelines & tools</sub></td>
+<td align="center" width="25%">🔷<br/><b>TypeScript</b><br/><sub>React Native, Expo,<br/>Next.js & Node.js</sub></td>
+<td align="center" width="25%">🎨<br/><b>UI/UX obsessed</b><br/><sub>Clean layouts, smooth motion,<br/>dark mode done right</sub></td>
+<td align="center" width="25%">🔐<br/><b>Cybersecurity</b><br/><sub>Learning it now —<br/>secure by default</sub></td>
+</tr>
+</table>
+
+- 🌍 Building for real people, in real languages, on real devices — my flagship app ships in **9 languages**, including Somali
+- 📱 Native feel on both platforms: true iOS tabs and headers, iPhone-style glass design on Android
+- 🧪 Everything tested on real phones; if a button exists, it works
 
 > *Building ideas into reality, one line of code at a time.*
 
@@ -36,6 +46,15 @@ A free, beautiful Quran app for the Muslim community — **no ads, no paywall, n
 Complete Quran with translations and tafsir, 97 reciters, prayer times, qibla, adhkar and tasbih, a kids section, memorisation planning, offline downloads and 9 full app languages including Somali.
 
 Built with **React Native + Expo**, designed to feel native on iPhone and Android.
+
+<div align="center">
+
+![114 surahs](https://img.shields.io/badge/114-surahs-00BF62?style=flat-square)
+![97 reciters](https://img.shields.io/badge/97-reciters-00BF62?style=flat-square)
+![9 languages](https://img.shields.io/badge/9-languages-00BF62?style=flat-square)
+![Free forever](https://img.shields.io/badge/free-forever-00BF62?style=flat-square)
+
+</div>
 
 </td>
 <td width="50%" valign="top">
